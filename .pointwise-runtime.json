@@ -3,5 +3,5 @@
   "kind": "cli",
   "setup": [],
   "verify": ["python3", "verify.py"],
-  "demo": ["python3", "-m", "fieldlog.demo"]
+  "demo": ["python3", "-m", "fieldlog.handover"]
 }

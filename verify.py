@@ -7,6 +7,7 @@ def main():
         ['-m', 'unittest', 'discover', '-s', 'tests', '-v'],
         ['-m', 'fieldlog.demo', '--check'],
         ['-m', 'fieldlog.window'],
+        ['-m', 'fieldlog.handover', '--check'],
     ]
     codes = []
     for args in checks:
